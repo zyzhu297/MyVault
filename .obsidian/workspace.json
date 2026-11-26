@@ -8,36 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "62cb5cbdf9f5818e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "英语/作文/作文.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "作文"
-            }
-          },
-          {
             "id": "39c4ac576cd36809",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/计算机网络/5.传输层/2.UDP.md",
+                "file": "英语/作文/作文好句积累.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2.UDP"
+              "title": "作文好句积累"
             }
           },
           {
-            "id": "9576bf0b3af1c6dd",
+            "id": "00fc2a015cb5b977",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/计算机网络/3.数据链路层/5.介质访问控制.md",
+                "file": "数学/杂项/卡特兰(Catalan)数.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "5.介质访问控制"
+              "title": "卡特兰(Catalan)数"
             }
           },
           {
@@ -85,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/计算机网络/4.网络层/4.路由算法与路由协议.md",
+                "file": "408/计算机组成原理/3.存储系统/4.外部存储器.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,35 +76,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "4.路由算法与路由协议"
-            }
-          },
-          {
-            "id": "63056b498c241d22",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "408/数据结构/代码.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "代码"
+              "title": "4.外部存储器"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -162,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "带宽",
+                "query": "磁盘驱动",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -265,7 +216,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "英语/作文/作文.md",
+                "file": "英语/作文/作文好句积累.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -317,42 +268,42 @@
   },
   "active": "3a6385bc53984978",
   "lastOpenFiles": [
-    "408/计算机网络/4.网络层/4.路由算法与路由协议.md.tmp.5072.56974ba7b576",
-    "408/计算机网络/5.传输层/3.TCP.md",
-    "408/数据结构/代码.md",
-    "408/数据结构/4.图/2.图的遍历.md",
-    "408/数据结构/4.图/3.图的应用.md",
-    "408/数据结构/4.图/1.图.md",
-    "408/计算机网络/5.传输层/2.UDP.md",
+    "英语/作文/作文好句积累.md.tmp.20024.040cb95b42d5",
+    "英语/作文/作文好句积累.md.tmp.20024.6c25120b748d",
+    "英语/作文/作文好句积累.md.tmp.20024.cf89e0ca5f4b",
+    "英语/作文/作文好句积累.md.tmp.20024.2aaf0f7eedbb",
+    "英语/作文/作文好句积累.md.tmp.20024.00f64f5f87af",
     "英语/作文/作文.md",
+    "英语/作文/作文好句积累.md",
+    "数学/魅力时刻.md",
+    "数学/细节.md",
+    "数学/需要再刷一次的题.md",
+    "数学/杂项/卡特兰(Catalan)数.md",
     "408/计算机网络/3.数据链路层/5.介质访问控制.md",
-    "408/计算机网络/3.数据链路层/3.差错控制.md",
     "408/计算机网络/3.数据链路层/4.流量控制与可靠传输机制.md",
-    "408/计算机网络/4.网络层/5.IP多播.md",
-    "408/计算机网络/4.网络层/4.路由算法与路由协议.md",
-    "408/计算机组成原理/3.存储系统/6.虚拟存储器.md",
-    "408/操作系统/5.输入输出管理/3.磁盘和固态硬盘.md",
-    "408/计算机组成原理/7.输入输出系统/1.输入输出系统基本概念.md",
+    "英语/句子.md",
+    "408/计算机网络/4.网络层/2.IPv4.md",
+    "408/计算机网络/4.网络层/3.IPv6.md",
+    "408/计算机网络/5.传输层/3.TCP.md",
+    "408/计算机组成原理/3.存储系统/2.主存储器.md",
     "408/计算机组成原理/3.存储系统/1.存储器概述.md",
+    "408/计算机组成原理/4.指令系统/1.指令系统.md",
+    "408/计算机网络/1.计算机网络体系结构/2.计算机网络体系结构与参考模型.md",
+    "408/计算机组成原理/5.中央处理器/7.多处理器的基本概念.md",
+    "408/计算机组成原理/6.总线/1.总线概述.md",
+    "408/操作系统/2.进程与线程/4.同步与互斥.md",
+    "408/操作系统/2.进程与线程/2.线程.md",
+    "408/操作系统/1.计算机系统概述/5.操作系统引导.md",
+    "408/计算机网络/6.应用层/2.域名系统.md",
+    "408/计算机网络/4.网络层/6.移动IP.md",
+    "408/计算机网络/4.网络层/6.移动IP.md.tmp.34236.38ca718246c8",
+    "408/计算机网络/4.网络层/6.移动IP.md.tmp.34236.f18bd1b4a905",
+    "408/计算机网络/4.网络层/6.移动IP.md.tmp.34236.c7e36dc24f0b",
+    "408/计算机网络/4.网络层/1.网络层的功能.md",
+    "408/计算机网络/4.网络层/4.路由算法与路由协议.md",
+    "408/计算机网络/4.网络层/4.路由算法与路由协议.md.tmp.5072.56974ba7b576",
     "408/计算机组成原理/3.存储系统/1.存储器概述.md.tmp.1792.da80e69f1aa3",
     "408/计算机组成原理/3.存储系统/1.存储器概述.md.tmp.41004.5c7ad85a6b8c",
-    "408/计算机组成原理/3.存储系统/1.存储器概述.md.tmp.41004.abb2b1459120",
-    "408/计算机组成原理/3.存储系统/1.存储器概述.md.tmp.41004.0fd9d0595dcf",
-    "408/操作系统/3.内存管理/2.虚拟内存管理.md",
-    "408/数据结构/6.排序/1.排序的基本概念.md",
-    "408/操作系统/3.内存管理/1.内存管理概念.md",
-    "408/计算机网络/6.应用层/总结.md",
-    "408/计算机网络/6.应用层/5.万维网.md",
-    "408/数据结构/6.排序/8.内部排序比较.md",
-    "408/计算机组成原理/2.数据的表示和运算/2.运算方法与运算电路.md",
-    "英语/作文/2000英一作文.md",
-    "英语/作文/作文好句积累.md",
-    "408/计算机网络/3.数据链路层/3.差错控制.md.tmp.2484.a5e470399939",
-    "408/计算机网络/3.数据链路层/3.差错控制.md.tmp.2484.8589a80a60ab",
-    "408/计算机网络/3.数据链路层/3.差错控制.md.tmp.2484.3d8834506334",
-    "408/计算机网络/3.数据链路层/3.差错控制.md.tmp.2484.c578ff9426af",
-    "408/计算机组成原理/3.存储系统/6.虚拟存储器.md.tmp.41288.0d049b1ef38d",
-    "408/操作系统/2.进程与线程/1.进程.md.tmp.29268.c2a5bf1ccfec",
     "数学/附件/Pasted image 20261105124312.png",
     "408/数据结构/6.排序/附件/置换-选择排序过程示例.png",
     "数学/附件/Pasted image 20261022102942.png",
