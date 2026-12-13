@@ -13,54 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "408/计算机组成原理/3.存储系统/1.存储器概述.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "1.存储器概述"
-            }
-          },
-          {
-            "id": "00fc2a015cb5b977",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "408/计算机组成原理/3.存储系统/5.高速缓冲存储器.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "5.高速缓冲存储器"
-            }
-          },
-          {
-            "id": "05475d871b4813e1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "英语/作文/作文.md",
                 "mode": "source",
                 "source": false,
@@ -78,9 +30,33 @@
               "icon": "lucide-file",
               "title": "作文"
             }
+          },
+          {
+            "id": "00fc2a015cb5b977",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "408/计算机网络/4.网络层/2.IPv4.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2.IPv4"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -114,7 +90,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "写分配",
+                "query": "smp",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -217,7 +193,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "英语/作文/作文.md",
+                "file": "408/计算机网络/4.网络层/2.IPv4.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -269,44 +245,44 @@
   },
   "active": "3a6385bc53984978",
   "lastOpenFiles": [
-    "408/计算机组成原理/5.中央处理器/3.数据通路的功能和基本结构.md",
-    "408/计算机组成原理/3.存储系统/5.高速缓冲存储器.md",
-    "408/数据结构/5.查找/4.B树和B+树.md",
-    "408/计算机组成原理/5.中央处理器/4.控制器的功能和工作原理.md",
-    "408/计算机网络/4.网络层/3.IPv6.md",
-    "408/计算机网络/4.网络层/2.IPv4.md",
-    "408/操作系统/4.文件管理/1.文件系统基础.md",
-    "408/操作系统/4.文件管理/2.目录.md",
-    "408/操作系统/4.文件管理/3.文件.md",
-    "408/计算机组成原理/2.数据的表示和运算/3.浮点数的表示与运算.md",
-    "408/计算机组成原理/1.计算机概述/2.计算机系统层次结构.md",
-    "408/计算机组成原理/1.计算机概述/3.计算机性能指标.md",
+    "408/难点.md",
+    "408/答案.md",
+    "408/记忆.md",
+    "408/总结/查找中成功失败总查询次数.md",
     "408/数据结构/5.查找/5.散列表.md",
-    "408/计算机网络/4.网络层/4.路由算法与路由协议.md",
-    "408/数据结构/3.树/3.森林.md",
-    "408/数据结构/3.树/3.森林.md.tmp.51172.5515b3f6ecd3",
-    "408/数据结构/3.树/2.二叉树.md",
-    "408/数据结构/5.查找/2.线性查找.md",
-    "408/数据结构/5.查找/3.树形查找.md",
-    "408/数据结构/5.查找/1.查找的基本概念.md",
-    "408/数据结构/4.图/3.图的应用.md",
-    "408/操作系统/1.计算机系统概述/6.虚拟机.md",
+    "数学/魅力时刻.md",
+    "英语/作文/作文语料库.md",
     "英语/作文/作文.md",
-    "408/计算机组成原理/3.存储系统/6.虚拟存储器.md",
-    "408/计算机组成原理/3.存储系统/4.外部存储器.md",
-    "408/计算机组成原理/3.存储系统/3.主存储器与 CPU 的连接.md",
-    "408/计算机网络/3.数据链路层/4.流量控制与可靠传输机制.md",
+    "408/计算机组成原理/3.存储系统/1.存储器概述.md",
+    "英语/作文/作文好句积累.md",
+    "408/计算机组成原理/3.存储系统/5.高速缓冲存储器.md",
+    "408/计算机网络/3.数据链路层/5.介质访问控制.md",
+    "408/计算机网络/4.网络层/4.路由算法与路由协议.md",
+    "408/操作系统/2.进程与线程/4.同步与互斥.md",
+    "408/操作系统/2.进程与线程/3.CPU 调度.md",
+    "408/操作系统/2.进程与线程/1.进程.md",
+    "408/计算机网络/3.数据链路层/3.差错控制.md",
+    "408/计算机网络/3.数据链路层/2.组帧.md",
+    "408/计算机网络/3.数据链路层/1.数据链路层的功能.md",
+    "408/计算机组成原理/5.中央处理器/4.控制器的功能和工作原理.md",
+    "408/计算机组成原理/5.中央处理器/3.数据通路的功能和基本结构.md",
+    "408/计算机组成原理/4.指令系统/1.指令系统.md",
+    "408/计算机网络/3.数据链路层/8.数据链路层设备.md",
+    "408/计算机网络/4.网络层/7.网络层设备.md",
+    "408/计算机网络/2.物理层/3.物理层设备.md",
+    "408/计算机组成原理/7.输入输出系统/3.输入输出方式.md",
+    "408/数据结构/4.图/1.图.md.tmp.12496.b263e8a3b030",
+    "408/数据结构/4.图/1.图.md.tmp.12496.eb1f6500aef6",
+    "408/操作系统/1.计算机系统概述/6.虚拟机.md.tmp.23804.0e536920f738",
+    "408/计算机组成原理/4.指令系统/1.指令系统.md.tmp.41656.7ce1f6914bb3",
+    "408/计算机组成原理/4.指令系统/1.指令系统.md.tmp.41656.486006667901",
+    "408/数据结构/3.树/3.森林.md.tmp.51172.5515b3f6ecd3",
     "数学/附件/Pasted image 20261210113206.png",
     "英语/作文/作文语料库.md.tmp.11176.5658f782d399",
     "数学/附件/Pasted image 20261209182810.png",
     "408/操作系统/2.进程与线程/3.CPU 调度.md.tmp.19976.00f6676f2df1",
     "408/操作系统/2.进程与线程/3.CPU 调度.md.tmp.19976.cb69b1088eef",
     "408/计算机组成原理/5.中央处理器/3.数据通路的功能和基本结构.md.tmp.37456.f2ac1613cb6b",
-    "408/操作系统/2.进程与线程/1.进程.md.tmp.37992.a93fea6273e9",
-    "408/数据结构/4.图/3.图的应用.md.tmp.300.80df5cb51fe4",
-    "408/操作系统/3.内存管理/1.内存管理概念.md.tmp.39180.5c63c827bf11",
-    "408/操作系统/5.输入输出管理/3.磁盘和固态硬盘.md.tmp.27064.3258e5e3a43e",
-    "408/操作系统/5.输入输出管理/3.磁盘和固态硬盘.md.tmp.27064.951813e22489",
     "数学/附件/Pasted image 20261203122016.png",
     "数学/附件/Pasted image 20261105124312.png",
     "数学/附件/Pasted image 20261022102942.png",
